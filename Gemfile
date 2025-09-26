@@ -7,7 +7,7 @@ gem 'dotenv', groups: [:development, :test]
 gem 'devise', '~> 4.9.4'
 
 # Add support for higher than HTTP/1.1 clients.
-gem 'httpx', '~> 1.3.1'
+gem 'httpx', '~> 1.6.2'
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.2"
